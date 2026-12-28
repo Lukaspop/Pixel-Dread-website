@@ -21,7 +21,7 @@ The website currently includes:
 
 ## Admin Access
 Access the backend via `/admin/*` using the following test credentials:
-- **Email:** test@tester.com
+- **Email:** test@tester.com (old credentials)
 - **Password:** secretpassword
 
 *Note: These are test credentials only. The database will be restructured in a future update, and these details are provided solely for testing purposes.*
